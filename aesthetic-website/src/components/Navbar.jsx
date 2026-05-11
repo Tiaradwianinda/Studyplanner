@@ -10,6 +10,7 @@ function Navbar() {
         <Link to='/studyplan'>Study Plan</Link>
         <Link to='/notes'>Notes</Link>
         <Link to='/contact'>Contact</Link>
+        <Link to="/profile">Profile</Link>
       </div>
     </nav>
   )
